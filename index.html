@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AjmRecordz - Musical Recording Studio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <img src="https://scontent.fmnl19-1.fna.fbcdn.net/v/t39.30808-6/482016407_1069597941852222_4631099606963379477_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeGg3Mm4iQp1A4EPUC14X1cs6R_swN-ak9PpH-zA35qT04EvbEvJQTOBLoPTGOCZ-9wop8_JmDZ-ENzd9EOQZ9-g&_nc_ohc=wAYYLEpIHfoQ7kNvwGN6gBF&_nc_oc=AdlFpL08Vu_hIQ_ZGKrcO5L35d9Ua0gUyvtNPQGc0kg8KUW6oDuklMzzo_2l6gyfFVQ&_nc_zt=23&_nc_ht=scontent.fmnl19-1.fna&_nc_gid=cDghh6cqcaxWitzBn5_Xcw&oh=00_Afn1h1bEiv7GPzfFZRpZBIrO6kF0Jr6WBfMOzstqeIrwrw&oe=69388AD9" alt="AjmRecordz Logo" class="logo"> AjmRecordz
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4">Welcome to AjmRecordz</h1>
+            <p class="lead">Your premier musical recording studio. Where beats come alive.</p>
+            <a href="#contact" class="btn btn-primary btn-lg">Book a Session</a>
+        </div>
+    </section>
+
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">About Us</h2>
+            <p>AjmRecordz is a state-of-the-art musical recording studio dedicated to capturing the essence of your sound. From indie artists to professional bands, we provide top-notch equipment and expertise to bring your music to life.</p>
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="https://via.placeholder.com/500x300?text=Studio+Interior" alt="Studio" class="img-fluid rounded">
+                </div>
+                <div class="col-md-6">
+                    <h4>Our Mission</h4>
+                    <p>To create an environment where creativity thrives, using cutting-edge technology and a passion for music.</p>
+                    <p><strong>Contact us:</strong> <a href="mailto:aljhaymorales24@gmail.com">aljhaymorales24@gmail.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Our Services</h2>
+            <div class="row">
+                <div class="col-md-4 text-center">
+                    <i class="fas fa-microphone fa-3x mb-3"></i>
+                    <h5>Recording</h5>
+                    <p>High-quality audio recording with professional mics and soundproof booths.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="fas fa-sliders-h fa-3x mb-3"></i>
+                    <h5>Mixing & Mastering</h5>
+                    <p>Polish your tracks to perfection with expert mixing and mastering services.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="fas fa-users fa-3x mb-3"></i>
+                    <h5>Artist Development</h5>
+                    <p>Guidance and production support to help artists grow their careers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Portfolio</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Sample Track 1</h5>
+                    <audio controls>
+                        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav" type="audio/wav"> <!-- Replace with real audio -->
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+                <div class="col-md-6">
+                    <h5>Sample Track 2</h5>
+                    <audio controls>
+                        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav" type="audio/wav"> <!-- Replace with real audio -->
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact Us</h2>
+            <form id="contactForm">
+                <div class="mb-3">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" required>
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" id="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2023 AjmRecordz. All rights reserved. <i class="fas fa-music"></i></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

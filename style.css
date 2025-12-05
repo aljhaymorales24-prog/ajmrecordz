@@ -1,0 +1,70 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.hero-section {
+    background: linear-gradient(to right, #000, #333), url('https://via.placeholder.com/1920x600?text=Musical+Background') no-repeat center center;
+    background-size: cover;
+    color: white;
+    padding: 100px 0;
+    position: relative;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+.navbar-brand i {
+    color: gold;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+audio {
+    width: 100%;
+}
+
+footer i {
+    color: gold;
+}
+
+/* Musical notes animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.hero-section h1::after {
+    content: '♪ ♫ ♪';
+    display: block;
+    font-size: 2rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Logo styling */
+.logo {
+    height: 40px; /* Adjust height as needed */
+    width: auto; /* Keeps aspect ratio */
+    margin-right: 10px; /* Space between logo and text */
+    border-radius: 5px; /* Optional: slight rounding for a polished look */
+}
